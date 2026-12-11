@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site (the admin at /admin/).",
+  "\"` runs manage.py in it,",
+  "` says what the site is; `--run \"",
+  "` sets up webship-js with the django CMS step pack; `--run` runs the suite.",
+  "`bash cmd-django-cms-project.sh",
+  "`bash cmd-tools-django-cms-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project, at https://"
+]
