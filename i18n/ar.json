@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site (the admin at /admin/).": ".ddev.site (لوحة الإدارة على /admin/).",
+  "\"` runs manage.py in it,": "\"` يشغّل فيه manage.py،",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the django CMS step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات django CMS؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-django-cms-project.sh": "`bash cmd-django-cms-project.sh",
+  "`bash cmd-tools-django-cms-cli.sh": "`bash cmd-tools-django-cms-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project, at https://": "في حاوية مثل أي مشروع آخر، على https://",
+  "django CMS": "django CMS"
+}
