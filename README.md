@@ -1,5 +1,9 @@
 # @webship.co/workspace-django-cms
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-django-cms) · [GitHub](https://github.com/webship/workspace-django-cms) · [Issues](https://github.com/webship/workspace-django-cms/issues) · [Releases](https://github.com/webship/workspace-django-cms/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/django-cms) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 django CMS for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real django CMS site in a container, a manage.py tool for the sites it built, the
 default accounts, the [django CMS step pack](https://github.com/webship/django-cms-steps) wired
@@ -14,15 +18,17 @@ The plugin is made from the reference platform plugin,
 [`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress); what differs is
 what django CMS needs, see [What is different from a PHP platform](#what-is-different-from-a-php-platform).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-django-cms   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-django-cms   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate django-cms                            # plugins.django-cms in settings.yml
 bash core/scripts/plugins.sh --install django-cms                             # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure django-cms                           # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require django-cms --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -99,6 +105,17 @@ of the reference and changes only this:
 | Install | `wp core install` | `manage.py migrate`; with `--install` the workspace account is created as the superuser |
 | Accounts | WP-CLI | A script run with the site's Python (`scripts/django-cms-accounts.py`) |
 | Users menu of the row | Reads the project type | Does not apply (no project type): `cmd-tools-django-cms-cli.sh --add-users`, or `cmd-tools-add-users.sh <name> django_cms` |
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of django CMS (the build makes them with its own tools).
+
+| User | Role in django CMS | What they can do |
+| --- | --- | --- |
+| `administrator` | superuser | Everything |
+| `editor` | staff + group Editors (page permissions) | Edits and publishes pages |
+
+Roles as django CMS documents them: https://docs.django-cms.org/en/latest/explanation/permissions.html
 
 ## The commands
 
